@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" data-name="Ebene 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1052.11 283.1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #0063a6;
+        font-family: AvenirNext-MediumItalic, 'Avenir Next';
+        font-style: italic;
+        font-weight: 500;
+        letter-spacing: 0em;
+      }
+
+      .cls-2 {
+        font-size: 138px;
+      }
+
+      .cls-3 {
+        letter-spacing: -.05em;
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-6, .cls-7 {
+        font-family: AvenirNext-Regular, 'Avenir Next';
+      }
+
+      .cls-4 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-5 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-6 {
+        letter-spacing: 0em;
+      }
+
+      .cls-7 {
+        letter-spacing: 0em;
+      }
+    </style>
+  </defs>
+  <text class="cls-2" transform="translate(152.98 193.71)"><tspan class="cls-3" x="0" y="0">C</tspan><tspan class="cls-4" x="92.04" y="0">O</tspan><tspan class="cls-1" x="203.69" y="0">!</tspan><tspan class="cls-7" x="243.84" y="0">C</tspan><tspan class="cls-5" x="342.1" y="0">OA</tspan><tspan class="cls-6" x="548.82" y="0">CH</tspan></text>
+</svg>
