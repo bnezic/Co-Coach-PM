@@ -3,15 +3,18 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "COCOACH_DEV_PREVIEW=1 next dev --hostname 127.0.0.1",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "db:check": "node scripts/db-check.mjs"
+    "db:check": "node scripts/db-check.mjs",
+    "user:create": "node scripts/create-user.mjs",
+    "dev:preview": "COCOACH_DEV_PREVIEW=1 next dev --hostname 127.0.0.1",
+    "dev:auth": "COCOACH_DEV_PREVIEW=0 next dev --hostname 127.0.0.1"
   },
   "dependencies": {
-    "@next/env": "^16.4.4",
-    "next": "16.4.4",
+    "@next/env": "^16.4.6",
+    "next": "16.4.6",
     "pg": "^8.23.1",
     "react": "19.3.0",
     "react-dom": "19.3.0",
@@ -24,7 +27,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.4",
+    "eslint-config-next": "16.4.6",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

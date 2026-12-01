@@ -1,24 +1,31 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
-
-First, run the development server:
+## Edit and preview pages locally
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://127.0.0.1:3000. The default development command skips login
+and the user database lookup, and shows a local preview badge. It cannot activate
+in production. Stop any running dev server before switching modes.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Edit `app/(app)/page.tsx` for the home page and the `page.tsx` files under
+`app/(app)/meilensteine`, `projectboard`, and `wissensdatenbank` for each section.
+Changes appear automatically. Shared navigation is in `app/(app)/layout.tsx`;
+`app/layout.tsx` contains the global document and fonts.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Test real login
+
+1. Configure `DATABASE_URL` and a random `SESSION_SECRET` of at least 32 characters
+   in `.env.local` using `.env.example` as a reference.
+2. Start PostgreSQL and run `npm run db:check`.
+3. Create an account with `npm run user:create -- <email> <password> [name]`
+   (password must have at least eight characters).
+4. Run `npm run dev:auth` and open http://127.0.0.1:3000/login.
+
+The preview command is for editing UI. Use `npm run dev:auth` to test
+sessions, permissions, and database behavior.
 
 ## Learn More
 
