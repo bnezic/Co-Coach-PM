@@ -1,6 +1,6 @@
 {
-  "/(app)/ai-coach/page": "app/(app)/ai-coach/page.js",
-  "/(app)/meilensteine/page": "app/(app)/meilensteine/page.js",
   "/(app)/page": "app/(app)/page.js",
-  "/(app)/projekte/page": "app/(app)/projekte/page.js"
+  "/(app)/projekte/page": "app/(app)/projekte/page.js",
+  "/(app)/teammitglieder/page": "app/(app)/teammitglieder/page.js",
+  "/_not-found/page": "app/_not-found/page.js"
 }
